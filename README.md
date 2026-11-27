@@ -1,6 +1,8 @@
 # Saria Linux
 
-<img width="1270" height="786" alt="saria-linux1 0" src="https://github.com/user-attachments/assets/d6c40a60-73a5-474e-ae95-5fa36e105dbc" />
+| Desktop & Offline Installer (`v1.3`) | LightDM Login Screen |
+| :---: | :---: |
+| <img width="440" alt="Saria Linux v1.3 Desktop & Installer" src="https://github.com/user-attachments/assets/a742deed-7c80-4cd4-b936-18611dfc3e07" /> | <img width="440" alt="Saria Linux v1.3 Login Screen" src="https://github.com/user-attachments/assets/9b5a4857-3b9c-4ee5-8acf-d11443966c67" /> |
 
 A lightweight Linux distribution based on **Debian 13 (Trixie)** with **LXDE**.
 
