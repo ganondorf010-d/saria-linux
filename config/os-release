@@ -1,0 +1,6 @@
+PRETTY_NAME="Saria Linux 1.1"
+NAME="Saria Linux"
+VERSION_ID="1.1"
+VERSION="1.1 (Trixie)"
+ID=saria
+ID_LIKE=debian
