@@ -33,3 +33,11 @@ qemu-system-x86_64 -m 2048 -cdrom saria-linux.iso
 
 ## Disclaimer & License
 Saria Linux is an independent, open-source project provided "as-is" without warranty under the **GNU General Public License v3.0 (GPLv3)**. Please test in a virtual machine and back up important files before installing on physical hardware.
+## Live Session Login
+
+When booting into the live environment (via VM or USB), use the following credentials at the LightDM login screen:
+
+* **Username:** `user`
+* **Password:** `user`
+
+> **Note:** Saria Linux is currently a **Live Session** ISO designed for testing and lightweight portable use. *(If you have a graphical installer like Calamares or a CLI install script included, you can mention it here!)*
