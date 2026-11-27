@@ -1,4 +1,5 @@
 # Saria Linux
+<img width="1270" height="786" alt="saria-linux1 0" src="https://github.com/user-attachments/assets/d6c40a60-73a5-474e-ae95-5fa36e105dbc" />
 
 A lightweight, fast Linux distribution based on **Debian 13 (Trixie)** featuring the **LXDE** desktop environment.
 
