@@ -7,7 +7,7 @@ A lightweight Linux distribution based on **Debian 13 (Trixie)** with **LXDE**.
 ## Specifications
 - **Base:** Debian 13 (Trixie)
 - **Desktop Environment:** LXDE
-- **ISO Size:** 621 MB (fits on a 700 MB CD-R)
+- **ISO Size:** 640 MB (fits on a 700 MB CD-R)
 - **Installer:** Offline `dialog` installer (BIOS/UEFI)
 - **Target Systems:** Legacy CD-booting hardware, low-resource PCs, and lightweight VMs
 
@@ -29,4 +29,4 @@ To install permanently, double-click **Install Saria Linux** on the desktop or r
 Released under the **GNU General Public License v3.0 (GPLv3)**. Test in a virtual machine and back up important data before installing on physical hardware.
 
 ## Download & Booting
-Download the latest `.iso` from the [Releases](https://github.com) page and consult standard documentation for QEMU or `dd` flashing commands.
+Download the latest `.iso` from the [Releases](https://github.com/ganondorf010-d/saria-linux/releases) page and consult standard documentation for QEMU or `dd` flashing commands.
