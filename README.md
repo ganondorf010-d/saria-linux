@@ -12,13 +12,23 @@ Saria Linux is designed to be lean, responsive, and easy on system resources—m
 * **Target Systems:** Low-resource hardware, older PCs, and lightweight VMs
 
 ## Download
-Grab the latest `.iso` image from the [Releases](../../releases) page.
+Grab the latest `.iso` image from the [Releases](../../releases) page. *(GitHub automatically provides a SHA256 checksum next to the download asset for verification.)*
 
-## Installation
+## Installation & Testing
+
+### Try in a Virtual Machine (QEMU)
+```bash
+qemu-system-x86_64 -m 2048 -cdrom saria-linux.iso
+```
+
+### Install on Physical Hardware
 1. Download the `saria-linux` `.iso` file from the **Releases** tab.
-2. Write the ISO to a USB drive using **Rufus**, **BalenaEtcher**, or `dd`:
+2. Write the ISO to a USB drive using Rufus, BalenaEtcher, or `dd`:
    ```bash
-   sudo dd if=saria-linux.iso of=/dev/sdX bs=4M status=progress
+   sudo dd if=saria-linux.iso of=/dev/sdX bs=4M status=progress oflag=sync
    ```
-   *(Replace `/dev/sdX` with your actual USB drive letter).*
+   *(Replace `/dev/sdX` with your actual USB drive device—double-check with `lsblk` so you don't overwrite the wrong drive.)*
 3. Boot from the USB drive to try or install Saria Linux.
+
+## Disclaimer & License
+Saria Linux is an independent, open-source project provided "as-is" without warranty under the **GNU General Public License v3.0 (GPLv3)**. Please test in a virtual machine and back up important files before installing on physical hardware.
