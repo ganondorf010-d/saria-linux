@@ -1,3 +1,25 @@
+> **⏸️ Project Status: On Hiatus (November 2026)**
+> Saria Linux is temporarily paused while I take a break from active development. This repository is archived in read-only mode, and I plan to return around **late 2027**. All releases and source files remain available for download below.
+
+---
+
+## Latest Release: Saria Linux 1.4
+
+You can download the ISO, checksums, copyrights, and complete source code from the [Releases](../../releases/latest) page.
+
+### Verify the ISO Checksum
+After downloading `saria-linux-1.4.iso` and `saria-linux-1.4.iso.sha256`, verify the integrity of the image:
+```bash
+sha256sum -c saria-linux-1.4.iso.sha256
+```
+
+### Reassemble the Complete Source Archive (GPLv3)
+In accordance with the GNU General Public License (GPLv3), the complete corresponding source code and copyright notices for Saria Linux 1.4 are provided in the release assets. Because the source archive is split into two parts, combine them before extracting:
+```bash
+cat saria-linux-1.4-source.tar.part1 saria-linux-1.4-source.tar.part2 > saria-linux-1.4-source.tar
+tar -xvf saria-linux-1.4-source.tar
+```
+
 # Saria Linux
 
 | Desktop & Offline Installer (`v1.3`) | LightDM Login Screen |
